@@ -1,0 +1,54 @@
+[
+  {
+    "ContainingType": "Enquiry.API.Controller.EnquiryMasterController",
+    "Method": "AddNewEnquiry",
+    "RelativePath": "api/EnquiryMaster/CreateNewEnquiry",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "obj",
+        "Type": "Enquiry.API.Model.EnquiryModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Enquiry.API.Controller.EnquiryMasterController",
+    "Method": "GetAllEnquiry",
+    "RelativePath": "api/EnquiryMaster/GetAllEnquiry",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Enquiry.API.Controller.EnquiryMasterController",
+    "Method": "UpdateEnquiry",
+    "RelativePath": "api/EnquiryMaster/UpdateEnquiry",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "obj",
+        "Type": "Enquiry.API.Model.EnquiryModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Enquiry.API.Controller.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

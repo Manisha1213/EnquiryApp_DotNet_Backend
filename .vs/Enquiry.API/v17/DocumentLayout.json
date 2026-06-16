@@ -1,0 +1,308 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\controller\\enquirymastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\controller\\enquirymastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\model\\enquirydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\model\\enquirydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\model\\enquiry.model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\model\\enquiry.model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\enquiry.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\enquiry.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\model\\enquiry.type.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\model\\enquiry.type.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\model\\enquiry.status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\model\\enquiry.status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\pages\\privacy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\pages\\privacy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\controller\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\controller\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|c:\\users\\manis\\onedrive\\desktop\\angular project\\angular2\\enquiry.api\\enquiry.api\\enquiry.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{097B9B26-0F69-44AE-82EF-DA662B3C683F}|Enquiry.API\\Enquiry.API.csproj|solutionrelative:enquiry.api\\enquiry.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Enquiry.API.csproj",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Enquiry.API.csproj",
+              "RelativeDocumentMoniker": "Enquiry.API\\Enquiry.API.csproj",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Enquiry.API.csproj",
+              "RelativeToolTip": "Enquiry.API\\Enquiry.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-14T19:41:15.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Enquiry.Model.cs",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Model\\Enquiry.Model.cs",
+              "RelativeDocumentMoniker": "Enquiry.API\\Model\\Enquiry.Model.cs",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Model\\Enquiry.Model.cs",
+              "RelativeToolTip": "Enquiry.API\\Model\\Enquiry.Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:37:33.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Enquiry.Type.cs",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Model\\Enquiry.Type.cs",
+              "RelativeDocumentMoniker": "Enquiry.API\\Model\\Enquiry.Type.cs",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Model\\Enquiry.Type.cs",
+              "RelativeToolTip": "Enquiry.API\\Model\\Enquiry.Type.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:31:09.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Program.cs",
+              "RelativeDocumentMoniker": "Enquiry.API\\Program.cs",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Program.cs",
+              "RelativeToolTip": "Enquiry.API\\Program.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T14:36:57.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnquiryMasterController.cs",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Controller\\EnquiryMasterController.cs",
+              "RelativeDocumentMoniker": "Enquiry.API\\Controller\\EnquiryMasterController.cs",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Controller\\EnquiryMasterController.cs",
+              "RelativeToolTip": "Enquiry.API\\Controller\\EnquiryMasterController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAYwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T08:19:34.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnquiryDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Model\\EnquiryDbContext.cs",
+              "RelativeDocumentMoniker": "Enquiry.API\\Model\\EnquiryDbContext.cs",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Model\\EnquiryDbContext.cs",
+              "RelativeToolTip": "Enquiry.API\\Model\\EnquiryDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T14:37:32.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Enquiry.API\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Enquiry.API\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T11:09:56.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Enquiry.Status.cs",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Model\\Enquiry.Status.cs",
+              "RelativeDocumentMoniker": "Enquiry.API\\Model\\Enquiry.Status.cs",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Model\\Enquiry.Status.cs",
+              "RelativeToolTip": "Enquiry.API\\Model\\Enquiry.Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:03:01.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Enquiry.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\appsettings.json",
+              "RelativeToolTip": "Enquiry.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-04T06:53:18.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Enquiry.API\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Enquiry.API\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T11:09:55.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Enquiry.API\\Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "Enquiry.API\\Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T11:09:56.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Privacy.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\Privacy.cshtml.cs",
+              "RelativeDocumentMoniker": "Enquiry.API\\Pages\\Privacy.cshtml.cs",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\Privacy.cshtml.cs",
+              "RelativeToolTip": "Enquiry.API\\Pages\\Privacy.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T11:09:56.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Enquiry.API\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Enquiry.API\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T11:09:56.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Enquiry.API\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Enquiry.API\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T11:09:55.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Error.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\Error.cshtml.cs",
+              "RelativeDocumentMoniker": "Enquiry.API\\Pages\\Error.cshtml.cs",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\Error.cshtml.cs",
+              "RelativeToolTip": "Enquiry.API\\Pages\\Error.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T11:09:55.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "Enquiry.API\\Pages\\Error.cshtml",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Pages\\Error.cshtml",
+              "RelativeToolTip": "Enquiry.API\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T11:09:55.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Controller\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Enquiry.API\\Controller\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Controller\\WeatherForecastController.cs",
+              "RelativeToolTip": "Enquiry.API\\Controller\\WeatherForecastController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T14:41:37.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Enquiry.API",
+              "DocumentMoniker": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Enquiry.API.csproj",
+              "RelativeDocumentMoniker": "Enquiry.API\\Enquiry.API.csproj",
+              "ToolTip": "C:\\Users\\manis\\OneDrive\\Desktop\\Angular Project\\angular2\\Enquiry.API\\Enquiry.API\\Enquiry.API.csproj",
+              "RelativeToolTip": "Enquiry.API\\Enquiry.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-06T06:24:34.552Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
