@@ -1,16 +1,21 @@
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
-WORKDIR /app
+WORKDIR /src
+
+COPY Enquiry.API/*.csproj Enquiry.API/
+RUN dotnet restore Enquiry.API/Enquiry.API.csproj
 
 COPY . .
-RUN dotnet restore
-RUN dotnet publish -c Release -o /app/publish
+WORKDIR /src/Enquiry.API
 
-FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
+RUN dotnet publish Enquiry.API.csproj -c Release -o /app/publish
+
+FROM mcr.microsoft.com/dotnet/aspnet:8.0
 WORKDIR /app
 
 COPY --from=build /app/publish .
 
-ENV ASPNETCORE_URLS=http://+:8080
-EXPOSE 8080
+ENV PORT=80
+ENV ASPNETCORE_URLS=http://+:80
+EXPOSE 80
 
-ENTRYPOINT ["dotnet", "EnquiryApp.dll"]
+ENTRYPOINT ["dotnet", "Enquiry.API.dll"]
